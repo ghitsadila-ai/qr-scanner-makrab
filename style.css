@@ -33,3 +33,24 @@ h1 {
     font-size: 18px;
     font-weight: bold;
 }
+#status{
+    margin-top:20px;
+    text-align:center;
+}
+
+#status h1{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+#status h2{
+    font-size:30px;
+    margin:5px 0;
+}
+
+#nextScan{
+    margin-top:20px;
+    padding:15px 35px;
+    font-size:20px;
+    cursor:pointer;
+}
